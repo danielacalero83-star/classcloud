@@ -1,0 +1,21 @@
+{
+  "name": "ClassCloud",
+  "short_name": "ClassCloud",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0b1d",
+  "theme_color": "#1c274a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassCloud</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1c274a">
+</head>
+<body>
+  <a href="#" class="header-logo">
+    <img src="logo.png" alt="Logo ClassCloud" class="logo-img">
+  </a>
+
+  <div class="clouds" aria-hidden="true">
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+  </div>
+
+  <main class="content-main">
+    <h1>Bienvenido a ClassCloud</h1>
+    <p class="subtitle">Obten tus links de descarga aquí</p>
+    <div class="buttons">
+      <a href="#" class="btn primary">Entrar</a>
+      <a href="#" class="btn secondary">Conocer más</a>
+    </div>
+  </main>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js");
+    }
+  </script>
+</body>
+</html>
+
